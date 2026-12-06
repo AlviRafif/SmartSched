@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SmartSched</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="sisi">
+      <div class="merek">
+        <span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>SmartSched</span>
+      </div>
+      <nav id="nav">
+        <a href="#beranda">Beranda</a>
+        <a href="#kalender">Kalender</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#cari">Cari waktu</a>
+      </nav>
+      <button type="button" id="tema" class="tema">Ganti tema</button>
+    </aside>
+
+    <div class="isi">
+      <header class="atas">
+        <div>
+          <h1 id="judul">SmartSched</h1>
+          <p id="subjudul"></p>
+        </div>
+        <button type="button" class="tombol utama" id="tambah">Tambah kegiatan</button>
+      </header>
+      <main id="halaman"></main>
+    </div>
+
+    <dialog id="dialog-form">
+      <form id="form" novalidate>
+        <h2 id="form-judul">Tambah kegiatan</h2>
+        <label
+          >Nama kegiatan
+          <input id="f-nama" maxlength="80" placeholder="Contoh: Rapat panitia" autocomplete="off" />
+        </label>
+        <label
+          >Tanggal
+          <input id="f-tanggal" type="date" />
+        </label>
+        <fieldset class="pilihan">
+          <legend>Jenis jadwal</legend>
+          <label><input type="radio" name="jenis" value="jam" checked /><span>Jam tertentu</span></label>
+          <label><input type="radio" name="jenis" value="harian" /><span>Seharian penuh</span></label>
+        </fieldset>
+        <div class="dua" id="f-jam">
+          <label>Jam mulai <input id="f-mulai" type="time" /></label>
+          <label>Jam selesai <input id="f-selesai" type="time" /></label>
+        </div>
+        <p class="galat" id="f-galat" role="alert" hidden></p>
+        <div class="aksi">
+          <button type="button" class="tombol" data-tutup>Batal</button>
+          <button class="tombol utama" id="f-simpan">Simpan</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="dialog-hapus">
+      <div class="konfirmasi">
+        <h2>Hapus kegiatan?</h2>
+        <p id="hapus-teks"></p>
+        <div class="aksi">
+          <button type="button" class="tombol" data-tutup>Batal</button>
+          <button type="button" class="tombol bahaya" id="hapus-ya">Hapus</button>
+        </div>
+      </div>
+    </dialog>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

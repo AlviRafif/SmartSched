@@ -1,0 +1,4 @@
+__pycache__/
+jadwal.json
+jadwal.json.tmp
+jadwal_rusak_*.json

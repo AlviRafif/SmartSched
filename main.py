@@ -1,5 +1,6 @@
 """
-main.py  -  Maxi Menu utama & penghubung seluruh fitur
+main.py  -  Maxi 
+Menu utama & penghubung seluruh fitur
 
 
 Jalankan dengan perintah:  python main.py

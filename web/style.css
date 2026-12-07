@@ -1,10 +1,4 @@
-/* =====================================================================
-   style.css  -  [Anggota 1] Tampilan versi web SmartSched
-   Gaya: gelap modern, bersih, minimalis
-   Tema bawaan gelap. Tombol tema di kanan atas mengganti ke versi terang.
-   ===================================================================== */
 
-/* ---------- warna & huruf (tema gelap, bawaan) ---------- */
 :root {
   color-scheme: dark;
   --latar: #101218;
@@ -30,7 +24,7 @@
   --huruf: "Geist", "Segoe UI", system-ui, sans-serif;
 }
 
-/* ---------- tema terang ---------- */
+/* tema terang*/
 :root[data-theme="light"] {
   color-scheme: light;
   --latar: #f6f7f9;
@@ -55,7 +49,7 @@
   --bayang: 0 1px 2px rgba(22, 26, 34, 0.05);
 }
 
-/* ---------- dasar ---------- */
+/*dasar */
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { background: var(--latar); }
@@ -75,7 +69,7 @@ svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; s
 :focus-visible { outline: 2px solid var(--utama); outline-offset: 2px; }
 ::selection { background: var(--utama-muda); }
 
-/* ---------- bar menu atas ---------- */
+/* bar menu atas  */
 .bar-atas {
   position: sticky;
   top: 0;
@@ -136,7 +130,7 @@ nav a[aria-current="page"] { background: var(--permukaan-2); color: var(--tinta)
 .tema:hover { color: var(--tinta); }
 .tema .isi-ikon { fill: currentColor; stroke: none; }
 
-/* ---------- area utama ---------- */
+/*area utama*/
 .isi { max-width: 1120px; margin: 0 auto; padding: 36px clamp(16px, 3.5vw, 40px) 64px; min-width: 0; }
 .atas { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
 .atas p { color: var(--redup); margin-top: 6px; max-width: 62ch; }
@@ -155,7 +149,7 @@ main { display: flex; flex-direction: column; gap: 16px; }
 .kepala { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .redup { color: var(--redup); font-size: 13px; }
 
-/* ---------- tombol ---------- */
+/*tombol*/
 .tombol {
   display: inline-flex;
   align-items: center;
@@ -178,7 +172,7 @@ main { display: flex; flex-direction: column; gap: 16px; }
 .tombol.bahaya { background: var(--penuh); border-color: var(--penuh); color: #fff; font-weight: 600; }
 .tombol.kecil { padding: 5px 11px; font-size: 13px; border-radius: 8px; background: transparent; }
 
-/* ---------- isian form ---------- */
+/*isian form*/
 label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500; color: var(--redup); }
 input {
   font: 400 15px var(--huruf);
@@ -201,7 +195,7 @@ input::placeholder { color: var(--redup); opacity: 0.7; }
 .pilihan input:checked + span { background: var(--utama-muda); border-color: var(--utama); color: var(--tinta); }
 .pilihan input:focus-visible + span { outline: 2px solid var(--utama); outline-offset: 2px; }
 
-/* ---------- garis waktu 7 hari (beranda) ---------- */
+/*garis waktu 7 hari (beranda)*/
 .rel { display: grid; grid-template-columns: 92px minmax(0, 1fr) 96px; gap: 16px; align-items: center; }
 .rel > a { color: var(--tinta); text-decoration: none; line-height: 1.25; font-weight: 500; }
 .rel > a:hover { color: var(--utama); }
@@ -250,7 +244,7 @@ input::placeholder { color: var(--redup); opacity: 0.7; }
 .status.sibuk { background: var(--sibuk-muda); color: var(--sibuk-teks); }
 .status.penuh { background: var(--penuh-muda); color: var(--penuh-teks); }
 
-/* ---------- daftar kegiatan ---------- */
+/*daftar kegiatan*/
 .daftar { display: flex; flex-direction: column; gap: 6px; }
 .daftar h3 { color: var(--redup); margin: 12px 0 2px; font-weight: 500; }
 .daftar h3:first-child { margin-top: 0; }
@@ -273,7 +267,7 @@ input::placeholder { color: var(--redup); opacity: 0.7; }
 .kegiatan div.aksi-baris { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .kosong { border: 1px dashed var(--garis); border-radius: 12px; padding: 28px; text-align: center; color: var(--redup); font-size: 14px; }
 
-/* ---------- kalender ---------- */
+/*  kalender  */
 .dua-kolom { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
 .dua-kolom > section:last-child .kegiatan { grid-template-columns: 3px minmax(0, 1fr); row-gap: 8px; }
 .dua-kolom > section:last-child .kegiatan > i { grid-row: span 2; }
@@ -304,7 +298,7 @@ input::placeholder { color: var(--redup); opacity: 0.7; }
 .cip { font-size: 11px; border-radius: 5px; padding: 1px 6px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; background: var(--sibuk-muda); color: var(--sibuk-teks); }
 .cip.harian { background: var(--penuh-muda); color: var(--penuh-teks); }
 
-/* ---------- cari waktu ---------- */
+/* cari waktu  */
 .cari { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 16px; align-items: start; }
 .cari form { display: flex; flex-direction: column; gap: 18px; }
 .hasil { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
@@ -321,7 +315,7 @@ input::placeholder { color: var(--redup); opacity: 0.7; }
 .kartu-hasil b { color: var(--tinta); font-weight: 500; }
 .kartu-hasil span { font-size: 13px; color: var(--luang-teks); }
 
-/* ---------- dialog & notifikasi ---------- */
+/*  dialog & notifikasi  */
 dialog {
   border: 1px solid var(--garis);
   border-radius: 18px;
@@ -355,7 +349,7 @@ dialog h2 { font-size: 18px; }
 }
 #toast.tampil { opacity: 1; transform: none; }
 
-/* ---------- layar sedang & kecil ---------- */
+/*  sedang & kecil  */
 @media (max-width: 980px) {
   .dua-kolom, .cari { grid-template-columns: minmax(0, 1fr); }
 }

@@ -1,5 +1,6 @@
 """
-storage.py  -  [Anggota 1] Project Lead, Penyimpanan Data & Integrasi
+storage.py  - Maxi
+Project Lead, Penyimpanan Data & Integrasi
 
 Isi file:
   A. Tampilan bersama  : warna, judul, pesan sukses/gagal, format tanggal

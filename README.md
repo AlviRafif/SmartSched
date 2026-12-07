@@ -13,11 +13,11 @@ Proyek Dasar-Dasar Pemrograman 1, Fakultas Ilmu Komputer.
 
 ## Tim Pengembang
 
-| Anggota | Nama - NPM | Peran | File |
+| Anggota | Nama | Peran | File |
 | --- | --- | --- | --- |
-| Anggota 1 | _isi di sini_ | Data, menu, dan tampilan | `storage.py`, `main.py`, `web/style.css`, `README.md`, `.gitignore` |
-| Anggota 2 | _isi di sini_ | Jadwal dan server | `fitur_jadwal.py`, `app.py`, `web/index.html` |
-| Anggota 3 | _isi di sini_ | Pencarian dan interaksi web | `fitur_pencarian.py`, `web/app.js` |
+| Bagian 1 | _maxi_ | Data, menu, dan tampilan | `storage.py`, `main.py`, `web/style.css`, `README.md`, `.gitignore` |
+| Bagian 2 | _alvi_ | Jadwal dan server | `fitur_jadwal.py`, `app.py`, `web/index.html` |
+| Bagian 3 | _mahesa_ | Pencarian dan interaksi web | `fitur_pencarian.py`, `web/app.js` |
 
 ## Latar Belakang
 

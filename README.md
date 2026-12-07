@@ -13,7 +13,7 @@ Proyek Dasar-Dasar Pemrograman 1, Fakultas Ilmu Komputer.
 
 ## Tim Pengembang
 
-| Anggota | Nama | Peran | File |
+| Bagian | Nama | Peran | File |
 | --- | --- | --- | --- |
 | Bagian 1 | _maxi_ | Data, menu, dan tampilan | `storage.py`, `main.py`, `web/style.css`, `README.md`, `.gitignore` |
 | Bagian 2 | _alvi_ | Jadwal dan server | `fitur_jadwal.py`, `app.py`, `web/index.html` |

@@ -21,10 +21,13 @@ Proyek Dasar-Dasar Pemrograman 1, Fakultas Ilmu Komputer.
 
 ## Latar Belakang
 
-Mencari waktu yang benar-benar kosong untuk rapat, belajar kelompok, atau
-kegiatan organisasi sering dilakukan manual dan rawan bentrok. SmartSched
-mencatat agenda, menolak jadwal yang bertabrakan, dan mencari waktu luang
-secara otomatis.
+Padatnya agenda perkuliahan, rapat organisasi, hingga aktivitas lain sering kali membuat mahasiswa kesulitan mengelola waktu dan menemukan celah waktu luang yang spesifik. Penelitian terhadap mahasiswa di Indonesia menunjukkan bahwa **93,8% responden** kesulitan mendapatkan waktu luang di siang hari akibat jadwal yang terlalu padat hingga terpaksa menunda jam tidur malam [1]. Selain itu, studi pendidikan juga mencatat bahwa sekitar **dua pertiga (66%) mahasiswa** mengalami kesulitan mengatur jadwal dan mengalami stres akademik karena tumpukan agenda yang saling bertabrakan [2], sementara manajemen waktu terbukti memberikan kontribusi signifikan sebesar **33%** terhadap produktivitas akademik mahasiswa [3].
+Selama ini, proses pengecekan dan pencarian waktu yang benar-benar kosong untuk rapat atau belajar kelompok masih sering dilakukan secara manual sehingga memakan waktu lama dan rawan terjadi tabrakan jadwal. Untuk mengatasi permasalahan tersebut, kami mengembangkan **SmartSched**, sebuah aplikasi pencatat jadwal berbasis Python (tersedia dalam versi terminal dan web) yang secara otomatis memvalidasi dan menolak jadwal bentrok serta mencarikan celah hari maupun jam kosong secara instan.
+
+### Referensi
+1. Penelitian *Gambaran Revenge Bedtime Procrastination pada Mahasiswa* — [ResearchGate](https://www.researchgate.net/publication/384827388_GAMBARAN_REVENGE_BEDTIME_PROCRASTINATION_PADA_MAHASISWA)
+2. Artikel Pendidikan *Kenapa Banyak Mahasiswa Kesulitan Atur Waktu?* (merujuk studi Lovin & Moreau) — [detikEdu](https://www.detik.com/edu/perguruan-tinggi/d-8006618/kenapa-banyak-mahasiswa-kesulitan-atur-waktu)
+3. Jurnal *Pengaruh Manajemen Stres dan Manajemen Waktu terhadap Produktivitas Akademik Mahasiswa* (JAEM, Vol. 2, No. 4, 2025) — [e-Jurnal Kampus Akademik](https://ejurnal.kampusakademik.co.id/index.php/jaem/article/download/7107/6185)
 
 ## Fitur
 

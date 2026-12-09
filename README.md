@@ -13,11 +13,11 @@ Proyek Dasar-Dasar Pemrograman 1, Fakultas Ilmu Komputer.
 
 ## Tim Pengembang
 
-| Bagian | Nama | Peran | File |
+| Bagian | Nama (NPM) | Peran | File |
 | --- | --- | --- | --- |
-| Bagian 1 | _maxi_ | Data, menu, dan tampilan | `storage.py`, `main.py`, `web/style.css`, `README.md`, `.gitignore` |
-| Bagian 2 | _alvi_ | Jadwal dan server | `fitur_jadwal.py`, `app.py`, `web/index.html` |
-| Bagian 3 | _mahesa_ | Pencarian dan interaksi web | `fitur_pencarian.py`, `web/app.js` |
+| Bagian 1 | _Maximilan Iglesias Saroha (2606859566)_ | Data, menu, dan tampilan | `storage.py`, `main.py`, `web/style.css`, `README.md`, `.gitignore` |
+| Bagian 2 | _Alvian Rafif Nugraha (2606806276)_ | Jadwal dan server | `fitur_jadwal.py`, `app.py`, `web/index.html` |
+| Bagian 3 | _Laksamana Mahesa Kusena (2606887960)_ | Pencarian dan interaksi web | `fitur_pencarian.py`, `web/app.js` |
 
 ## Latar Belakang
 

@@ -8,8 +8,8 @@ Proyek Dasar-Dasar Pemrograman 1, Fakultas Ilmu Komputer.
 
 ## Tautan
 
-- Video demo (YouTube): _[isi tautan di sini](https://youtu.be/vboM9GjBdio)_
-- Repositori GitHub: _[isi tautan di sini](https://github.com/AlviRafif/SmartSched)_
+- Video demo (YouTube): _[https://youtu.be/vboM9GjBdio](https://youtu.be/vboM9GjBdio)_
+- Repositori GitHub: _[https://github.com/AlviRafif/SmartSched](https://github.com/AlviRafif/SmartSched)_
 
 ## Tim Pengembang
 
